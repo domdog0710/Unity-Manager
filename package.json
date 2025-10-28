@@ -1,0 +1,10 @@
+{
+  "name": "com.domdom.unity.manager",
+  "displayName": "Unity Manager",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "description": "Unity Manager",
+  "author": {
+    "name": "Dom Dom"
+  }
+}
